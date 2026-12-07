@@ -4,7 +4,7 @@
 <rect width="1200" height="520" rx="12" fill="#0d1117"/>
 <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#e6edf3}.label{font-size:15px;fill:#a5aebc}.value{font-size:38px;font-weight:600}</style>
 <text x="40" y="43" class="" font-size="21" font-weight="600">Activity</text>
-<text x="1160" y="43" class="label" text-anchor="end">2025-12-07 — 2026-12-06</text>
+<text x="1160" y="43" class="label" text-anchor="end">2025-12-07 — 2026-12-07</text>
 <text x="40" y="104" class="value" >68</text>
 <text x="40" y="132" class="label" >Contributions</text>
 <text x="330" y="104" class="value" >18</text>
@@ -378,6 +378,7 @@
 <rect x="1111" y="267" width="16" height="16" rx="3" fill="#202832"><title>2026-12-04: 0 contributions</title></rect>
 <rect x="1111" y="288" width="16" height="16" rx="3" fill="#202832"><title>2026-12-05: 0 contributions</title></rect>
 <rect x="1132" y="162" width="16" height="16" rx="3" fill="#33443d"><title>2026-12-06: 2 contributions</title></rect>
+<rect x="1132" y="183" width="16" height="16" rx="3" fill="#202832"><title>2026-12-07: 0 contributions</title></rect>
 <text x="40" y="335" class="label" >Less</text>
 <rect x="82" y="322" width="16" height="16" rx="3" fill="#202832"/>
 <rect x="103" y="322" width="16" height="16" rx="3" fill="#33443d"/>
@@ -388,20 +389,20 @@
 <path d="M40 365H1160" stroke="#28313d"/>
 <text x="40" y="401" class="" font-size="21" font-weight="600">Languages</text>
 <text x="1160" y="401" class="label" text-anchor="end">Public source · by size</text>
-<rect x="40.00" y="422" width="595.97" height="12" fill="#3572A5"/>
-<rect x="635.97" y="422" width="206.98" height="12" fill="#f1e05a"/>
-<rect x="842.94" y="422" width="197.95" height="12" fill="#555555"/>
-<rect x="1040.90" y="422" width="107.96" height="12" fill="#3D6117"/>
-<rect x="1148.85" y="422" width="7.79" height="12" fill="#427819"/>
-<rect x="1156.64" y="422" width="3.36" height="12" fill="#727e90"/>
+<rect x="40.00" y="422" width="603.67" height="12" fill="#3572A5"/>
+<rect x="643.67" y="422" width="203.65" height="12" fill="#f1e05a"/>
+<rect x="847.32" y="422" width="194.77" height="12" fill="#555555"/>
+<rect x="1042.09" y="422" width="106.22" height="12" fill="#3D6117"/>
+<rect x="1148.31" y="422" width="8.39" height="12" fill="#427819"/>
+<rect x="1156.70" y="422" width="3.30" height="12" fill="#727e90"/>
 <circle cx="45" cy="460" r="5" fill="#3572A5"/>
-<text x="60" y="465" class="label" >Python  53.2%</text>
+<text x="60" y="465" class="label" >Python  53.9%</text>
 <circle cx="420" cy="460" r="5" fill="#f1e05a"/>
-<text x="435" y="465" class="label" >JavaScript  18.5%</text>
+<text x="435" y="465" class="label" >JavaScript  18.2%</text>
 <circle cx="795" cy="460" r="5" fill="#555555"/>
-<text x="810" y="465" class="label" >C  17.7%</text>
+<text x="810" y="465" class="label" >C  17.4%</text>
 <circle cx="45" cy="490" r="5" fill="#3D6117"/>
-<text x="60" y="495" class="label" >TeX  9.6%</text>
+<text x="60" y="495" class="label" >TeX  9.5%</text>
 <circle cx="420" cy="490" r="5" fill="#427819"/>
 <text x="435" y="495" class="label" >Makefile  0.7%</text>
 <circle cx="795" cy="490" r="5" fill="#727e90"/>

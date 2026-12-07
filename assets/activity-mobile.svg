@@ -118,15 +118,16 @@
 <rect x="506" y="427" width="27" height="18" rx="3" fill="#202832"/>
 <rect x="506" y="452" width="27" height="18" rx="3" fill="#202832"/>
 <rect x="540" y="302" width="27" height="18" rx="3" fill="#33443d"/>
+<rect x="540" y="327" width="27" height="18" rx="3" fill="#202832"/>
 <text x="30" y="525" class="" font-size="28" font-weight="600">Languages</text>
 <circle cx="36" cy="566" r="6" fill="#3572A5"/>
-<text x="54" y="573" class="label" >Python 53.2%</text>
+<text x="54" y="573" class="label" >Python 53.9%</text>
 <circle cx="321" cy="566" r="6" fill="#f1e05a"/>
-<text x="339" y="573" class="label" >JavaScript 18.5%</text>
+<text x="339" y="573" class="label" >JavaScript 18.2%</text>
 <circle cx="36" cy="609" r="6" fill="#555555"/>
-<text x="54" y="616" class="label" >C 17.7%</text>
+<text x="54" y="616" class="label" >C 17.4%</text>
 <circle cx="321" cy="609" r="6" fill="#3D6117"/>
-<text x="339" y="616" class="label" >TeX 9.6%</text>
+<text x="339" y="616" class="label" >TeX 9.5%</text>
 <circle cx="36" cy="652" r="6" fill="#427819"/>
 <text x="54" y="659" class="label" >Makefile 0.7%</text>
 <circle cx="321" cy="652" r="6" fill="#727e90"/>
